@@ -131,3 +131,18 @@ Assets-Masters
 5.
 
 vega-strike-cloudflare-api
+
+Bei Cloudflare Dashboard anmelden.
+Links auf Workers & Pages gehen.
+Create application auswählen.
+Create Worker auswählen.
+Einen Namen vergeben.
+Worker erstellen und anschließend über die URL testen.
+Dein erster Endpunkt könnte beispielsweise so aussehen:
+https://meine-api.mein-account.workers.dev
+6. Meine Empfehlung für deine Infrastruktur
+Ich würde zunächst nichts an deinem bestehenden Server verändern.
+Du hast bereits deine Python-FastAPI-Infrastruktur. Deshalb würde ich zwei Möglichkeiten getrennt betrachten:
+Cloudflare Worker als API: Kleine Funktionen direkt bei Cloudflare betreiben.
+Cloudflare Worker als Proxy: Anfragen entgegennehmen, prüfen und an deine vorhandene Python-API weiterleiten.
+Später kannst du D1 für kleine SQL-Datenbanken und R2 für Dateien ergänzen.
