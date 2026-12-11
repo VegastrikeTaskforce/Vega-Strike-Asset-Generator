@@ -140,9 +140,25 @@ Einen Namen vergeben.
 Worker erstellen und anschließend über die URL testen.
 Dein erster Endpunkt könnte beispielsweise so aussehen:
 https://meine-api.mein-account.workers.dev
-6. Meine Empfehlung für deine Infrastruktur
+Meine Empfehlung für deine Infrastruktur
 Ich würde zunächst nichts an deinem bestehenden Server verändern.
 Du hast bereits deine Python-FastAPI-Infrastruktur. Deshalb würde ich zwei Möglichkeiten getrennt betrachten:
 Cloudflare Worker als API: Kleine Funktionen direkt bei Cloudflare betreiben.
 Cloudflare Worker als Proxy: Anfragen entgegennehmen, prüfen und an deine vorhandene Python-API weiterleiten.
 Später kannst du D1 für kleine SQL-Datenbanken und R2 für Dateien ergänzen.
+
+vega-strike-asset-generator
+
+Aufgabe des Repositories zunächst:
+Vorhandene Vega-Strike-Repositories analysieren.
+Assets inventarisieren.
+Dateiformate und Abhängigkeiten erkennen.
+Beschreibungen der vorhandenen Gestaltungselemente erstellen.
+Daraus später Design- und Technikregeln ableiten.
+Technisch:
+Python 3
+Git
+JSON für Inventar und Metadaten
+Blender-Anbindung gegebenenfalls später
+Docker optional für eine reproduzierbare Entwicklungsumgebung.
+Wichtig: Das neue Repository arbeitet zunächst ausschließlich lesend auf den vorhandenen Vega-Strike-Dateien.
