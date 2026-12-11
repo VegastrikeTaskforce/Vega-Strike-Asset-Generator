@@ -113,6 +113,7 @@ Erkannte Designregeln
 Damit hätten wir später auch ein Werkzeug, mit dem die Community Designs überprüfen und ergänzen kann.
 
 ***************************************************
+1. Handarbeit
 
 2. AssetScanner und visueller Katalog
 Repo 
@@ -122,3 +123,11 @@ Erst danach legen wir fest, welche Arbeiten sich automatisieren lassen.
 Die beiden wichtigen Repositories:
 Assets-Production
 Assets-Masters
+
+3. 
+
+4.
+
+5.
+
+vega-strike-cloudflare-api
