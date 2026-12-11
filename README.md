@@ -132,6 +132,14 @@ Assets-Masters
 
 vega-strike-cloudflare-api
 
+vega-strike-cloudflare-api/
+├── src/
+│   └── index.js
+├── test/
+├── package.json
+├── wrangler.toml
+└── README.md
+
 Bei Cloudflare Dashboard anmelden.
 Links auf Workers & Pages gehen.
 Create application auswählen.
